@@ -1,0 +1,24 @@
+{
+  "name": "patchright-example",
+  "version": "0.1.0",
+  "description": "TypeScript boilerplate for building undetected web scrapers with Patchright",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "quickstart": "tsx examples/01-quickstart.ts",
+    "extract": "tsx examples/02-extract-data.ts",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "patchright install chrome || patchright install chromium || echo Browser auto-install failed - your dependencies are fine. Run npx patchright install chrome manually, or see README Troubleshooting."
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "patchright": "^1.61.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
